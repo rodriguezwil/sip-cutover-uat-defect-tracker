@@ -6,6 +6,22 @@ A detailed vendor-delivery and cutover-readiness simulation for a single fiction
 
 > **Simulation notice:** Carrier names, dates, people/roles, service records, milestones, risks, and outcomes are invented for demonstration. No real carrier engagement, customer information, telephone numbers, or production evidence is represented.
 
+## Dashboard snapshots
+
+The previews below expose the main decisions and data views without requiring a workbook or Power BI Desktop. They use the same fictional project dataset as the downloadable files. The Power BI image is a **design preview** generated from the normalized CSV model; a `.pbix` report is not included yet.
+
+### Excel executive readiness dashboard
+
+![Executive readiness dashboard preview](snapshots/01-executive-readiness.png)
+
+### Carrier delivery scorecard
+
+![Carrier delivery scorecard preview](snapshots/02-carrier-scorecard.png)
+
+### Power BI risk, actions, and decisions page design
+
+![Power BI risk, actions, and decisions design preview](snapshots/03-power-bi-risk-actions-preview.png)
+
 ## Portfolio downloads
 
 - [Download the Excel delivery dashboard](Telecom_Carrier_Delivery_Dashboard.xlsx)
