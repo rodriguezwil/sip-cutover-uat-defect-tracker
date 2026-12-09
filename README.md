@@ -17,6 +17,16 @@ These screenshots document the fictional Jira setup: the project work list, epic
 ### Scope confirmation issue
 ![Jira scope confirmation issue](screenshots/03-scope-confirmation-issue.webp)
 
+## Vendor delivery dashboard
+
+A companion portfolio simulation models delivery across three fictional telecom carriers, with carrier milestone variance, critical-path dependencies, action aging, risk scoring, explicit delivery decisions, and an executive readiness view.
+
+- [Open the Vendor Delivery Dashboard case study](vendor-delivery-dashboard/)
+- [Download the Excel dashboard](vendor-delivery-dashboard/Telecom_Carrier_Delivery_Dashboard.xlsx)
+- [Power BI report blueprint, model relationships, and DAX](vendor-delivery-dashboard/PowerBI-Report-Blueprint.md)
+
+All carrier names, dates, actions, and outcomes are simulated. The recommended decision at the 9 Dec 2026 snapshot is to hold final cutover approval while keeping 18 Dec conditional, with 22 Dec as the fallback if circuit acceptance misses the stated gate.
+
 ## What the tracker demonstrates
 
 - Eight inbound, outbound, routing, voicemail, caller ID, and failover test cases
