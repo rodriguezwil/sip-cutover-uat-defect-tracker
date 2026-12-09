@@ -4,15 +4,15 @@
 
 A detailed vendor-delivery and cutover-readiness simulation for a single fictional office migrating **120 voice numbers** to SIP, with a target cutover of **18 Dec 2026**. It models delivery across three fictional telecom carriers and turns milestone variance, dependencies, actions, risks, and decisions into an executive readiness view.
 
+### Excel delivery dashboard preview
+
+![Excel delivery dashboard preview showing milestone completion, on-time performance, critical gates, overdue actions, carrier status, and cutover decision](snapshots/01-executive-readiness.png)
+
 > **Simulation notice:** Carrier names, dates, people/roles, service records, milestones, risks, and outcomes are invented for demonstration. No real carrier engagement, customer information, telephone numbers, or production evidence is represented.
 
-## Dashboard snapshots
+## Additional dashboard snapshots
 
-The previews below expose the main decisions and data views without requiring a workbook or Power BI Desktop. They use the same fictional project dataset as the downloadable files. The Power BI image is a **design preview** generated from the normalized CSV model; a `.pbix` report is not included yet.
-
-### Excel executive readiness dashboard
-
-![Executive readiness dashboard preview](snapshots/01-executive-readiness.png)
+These additional views use the same fictional project dataset as the downloadable files. The Power BI image is a **design preview** generated from the normalized CSV model; a `.pbix` report is not included yet.
 
 ### Carrier delivery scorecard
 
