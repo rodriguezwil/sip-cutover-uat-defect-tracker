@@ -2,7 +2,20 @@
 
 Portfolio demonstration for a **fictional SIP migration wave**. The workbook models UAT scenarios, results, defects, retests, and sign-off readiness.
 
-> **Simulation notice:** All scenarios, outcomes, defects, and counts are fictional examples. They are not production test evidence, customer information, or an actual business sign-off.
+> **Simulation notice:** All scenarios, outcomes, defects, and counts are fictional. They are not production test evidence, customer information, or an actual business sign-off.
+
+## Jira project snapshots
+
+These screenshots document the fictional Jira setup: the project work list, epic and child work items, and the scope confirmation issue.
+
+### Project work list
+![Jira project work list](screenshots/01-project-work-list.webp)
+
+### Epic and child work items
+![Jira epic with child work items](screenshots/02-epic-child-work-items.webp)
+
+### Scope confirmation issue
+![Jira scope confirmation issue](screenshots/03-scope-confirmation-issue.webp)
 
 ## What the tracker demonstrates
 
@@ -11,12 +24,24 @@ Portfolio demonstration for a **fictional SIP migration wave**. The workbook mod
 - Defect ownership, severity, status, and retest tracking
 - A sign-off gate based on the simulated acceptance criteria
 
-The sample summary currently shows 3 Passed, 2 Failed, 1 Blocked, and 2 Not Run. These are illustrative counts and update from the case statuses.
-
 ## Files
 
-The Excel workbook and sheet previews are available in the project package shared with this portfolio. The workbook contains three tabs: **Summary**, **UAT Cases**, and **Defect Log**.
+- [Download the Excel tracker](SIP_Cutover_UAT_Defect_Tracker.xlsx)
+- The workbook includes **Summary**, **UAT Cases**, and **Defect Log** tabs.
+
+The sample summary shows 3 Passed, 2 Failed, 1 Blocked, and 2 Not Run. These are illustrative counts that update from the case statuses.
+
+## Sheet previews
+
+### Summary
+![Summary sheet preview](previews/Summary.png)
+
+### UAT cases
+![UAT cases preview](previews/UAT_Cases.png)
+
+### Defect log
+![Defect log preview](previews/Defect_Log.png)
 
 ## Use safely
 
-Replace the sample scenarios with approved cases for your own environment, and record expected and actual results, evidence references, owners, and retest outcomes. Do not enter confidential customer, carrier, phone-number, or production data into a public copy.
+Replace the sample scenarios with approved cases for your environment. Record expected and actual results, evidence references, owners, and retest outcomes. Do not enter confidential customer, carrier, phone-number, or production data into a public copy.
