@@ -4,7 +4,7 @@
 A portfolio simulation for one fictional office and a single SIP migration wave: 120 voice numbers, three fictional telecom carriers, target cutover **18 Dec 2026**, status snapshot **9 Dec 2026**. Every carrier, date, milestone, risk, and result is invented. This is not a record of an actual carrier engagement or production service.
 
 ## Import and model
-Import the six CSV files in this folder. Use a star-style model:
+Import the seven CSV files in this folder. Use a star-style model:
 
 - `DimCarrier[CarrierID]` 1 → * `FactMilestones[CarrierID]`
 - `DimCarrier[CarrierID]` 1 → * `FactActions[CarrierID]`
