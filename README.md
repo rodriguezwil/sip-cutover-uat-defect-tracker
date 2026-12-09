@@ -39,7 +39,7 @@ All carrier names, dates, actions, and outcomes are simulated. The recommended d
 - [Download the Excel tracker](SIP_Cutover_UAT_Defect_Tracker.xlsx)
 - The workbook includes **Summary**, **UAT Cases**, and **Defect Log** tabs.
 
-The sample summary shows 3 Passed, 2 Failed, 1 Blocked, and 2 Not Run. These are illustrative counts that update from the case statuses.
+The sample summary shows 4 Passed, 1 Failed, 1 Blocked, and 2 Not Run. These are illustrative counts that update from the case statuses.
 
 ## Sheet previews
 
